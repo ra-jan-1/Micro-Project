@@ -1,0 +1,8 @@
+[
+  {"id":1, "name":"Red Football", "price":19.99, "desc":"Size 5, synthetic", "img":"/images/football.jpg"},
+  {"id":2, "name":"Blue Jersey", "price":29.99, "desc":"Cotton, size M", "img":"/images/jersey.jpg"},
+  {"id":3, "name":"Water Bottle", "price":9.99, "desc":"750ml", "img":"/images/bottle.jpg"},
+  {"id":4, "name":"Goalkeeper Gloves", "price":34.99, "desc":"Grip tech", "img":"/images/gloves.jpg"},
+  {"id":5, "name":"Shin Guards", "price":14.99, "desc":"Lightweight", "img":"/images/guards.jpg"},
+  {"id":6, "name":"Training Cone Pack", "price":7.99, "desc":"10 cones", "img":"/images/cones.jpg"}
+]
